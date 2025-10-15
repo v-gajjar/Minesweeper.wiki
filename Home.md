@@ -1,3 +1,4 @@
+
 Minesweeper Wiki
 
 Welcome to the project wiki. This is the central guide for contributors and curious readers. Use the navigation below to jump to the right page.
@@ -140,59 +141,52 @@ See: [[File Map]] for an expanded, up‑to‑date tree.
 ## Development Workflow
 
 - Create a feature branch from main.
-Commit small, focused changes with clear messages.
-
-Run npm test and ensure all tests pass.
-
-Open a pull request with a concise description and screenshots if UI changes.
+- Commit small, focused changes with clear messages.
+- Run npm test and ensure all tests pass.
+- Open a pull request with a concise description and screenshots if UI changes.
 
 Follow the PR template and link related issues.
 
-CI expectations:
+### CI expectations:
 
-Lint, type‑check, and unit tests must pass.
+- Lint, type‑check, and unit tests must pass.
+- New UI behavior should include test coverage where practical.
 
-New UI behavior should include test coverage where practical.
+### Testing
 
-Testing
+- Unit tests live under src/tests/unit using Vitest and Testing Library.
+- Prefer testing behavior over implementation details.
+- For async/timer behavior, use Vitest fake timers and advance time deterministically.
 
-Unit tests live under src/tests/unit using Vitest and Testing Library.
+### Guides:
 
-Prefer testing behavior over implementation details.
-
-For async/timer behavior, use Vitest fake timers and advance time deterministically.
-
-Guides:
-
-[[Testing Guide]] for common patterns and utilities.
+- [[Testing Guide]] for common patterns and utilities.
 
 Accessibility & UX
 
-Keyboard navigation for board cells and controls.
-
-Sufficient color contrast in both light and dark themes.
-
-ARIA attributes on interactive elements (e.g., cells and counters).
+- Keyboard navigation for board cells and controls.
+- Sufficient color contrast in both light and dark themes.
+- ARIA attributes on interactive elements (e.g., cells and counters).
 
 See: [[Accessibility Checklist]].
 
-Roadmap
+---
+
+## Roadmap
 
 Planned improvements include:
 
-Additional difficulty presets and custom board sizes.
-
-Polished dark mode and theming options.
-
-Sound effects and animations.
-
-Expanded keyboard shortcuts and mobile gestures.
-
-Performance and bundle size tuning.
+- Additional difficulty presets and custom board sizes.
+- Polished dark mode and theming options.
+- Sound effects and animations.
+- Expanded keyboard shortcuts and mobile gestures.
+- Performance and bundle size tuning.
 
 The live list is tracked here: [[Roadmap]].
 
-Contributing
+---
+
+## Contributing
 
 We welcome contributions of all kinds: bug reports, features, docs, tests, and UX feedback.
 
@@ -204,19 +198,20 @@ Start here:
 
 By participating, you agree to follow our Code of Conduct.
 
-Code of Conduct
+---
+ 
+## Code of Conduct
 
 This project adheres to the Contributor Covenant v2.0. Our intent is to ensure a welcoming, harassment‑free environment for all participants.
 
-Summary: Be respectful, assume good intent, provide constructive feedback, and protect privacy.
+- Summary: Be respectful, assume good intent, provide constructive feedback, and protect privacy.
+- Reporting: Email incidents to vgajjarr22@gmail.com. Reports are reviewed promptly and confidentially.
+- Enforcement: Community leaders may remove content, restrict access, or apply bans per severity and history.
+- Full text: [[Code of Conduct]].
 
-Reporting: Email incidents to vgajjarr22@gmail.com. Reports are reviewed promptly and confidentially.
+---
 
-Enforcement: Community leaders may remove content, restrict access, or apply bans per severity and history.
-
-Full text: [[Code of Conduct]].
-
-FAQ
+## FAQ
 
 Why another Minesweeper?
 To provide a clean learning reference for React/TypeScript with a real game, strong tests, and modern tooling.
