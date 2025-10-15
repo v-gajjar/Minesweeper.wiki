@@ -1,5 +1,3 @@
-## Game Rules
-
 - The game begins with all cells hidden. A set number of mines are randomly distributed across the board once the first move is made.  
 - Your goal is to **reveal every safe cell**—that is, every cell that does not contain a mine.  
 - If you **left-click** on a cell containing a mine, the game ends immediately.  
