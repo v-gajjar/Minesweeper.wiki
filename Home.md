@@ -189,11 +189,10 @@ We welcome contributions of all kinds: bug reports, features, docs, tests, and U
 
 Start here:
 
-[[Contributing Guide]] for setup, branch naming, commit style, and PR checklist.
+- [[Contributing Guide]] for setup, branch naming, commit style, and PR checklist.
+- [[Issue Labels]] to find good first issues and priorities.
 
-[[Issue Labels]] to find good first issues and priorities.
-
-By participating, you agree to follow our Code of Conduct.
+By participating, you agree to follow our [[Code of Conduct]].
 
 ---
  
