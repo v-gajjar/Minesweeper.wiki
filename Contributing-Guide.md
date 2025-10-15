@@ -1,5 +1,3 @@
-# Contributing Guide
-
 ## Introduction
 
 Welcome! Thank you for considering making a contribution to the project. A variety of contributions so far have really helped to improve the project, and yours could too!
