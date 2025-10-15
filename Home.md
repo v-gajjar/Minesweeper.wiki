@@ -19,7 +19,9 @@ Table of Contents
 ---
 
 ## Project Overview
+
 A community-driven, open-source reimagining of the iconic Minesweeper game. Not another generic, copycat clone; We're evolving the game with modern styling and thoughtful UX for a variety of users. 
+
 ---
 
 ## Quick Start
@@ -129,17 +131,12 @@ See: [[File Map]] for an expanded, up‑to‑date tree.
 
 ## Development Workflow
 
-- Create a feature branch from main.
+- Please make sure develop is up to date and create a branch off it.
 - Commit small, focused changes with clear messages.
 - Run npm test and ensure all tests pass.
 - Open a pull request with a concise description and screenshots if UI changes.
 
 Follow the PR template and link related issues.
-
-### CI expectations:
-
-- Lint, type‑check, and unit tests must pass.
-- New UI behavior should include test coverage where practical.
 
 ### Testing
 
