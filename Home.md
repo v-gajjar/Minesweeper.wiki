@@ -19,15 +19,7 @@ Table of Contents
 ---
 
 ## Project Overview
-
-A modern, open‑source reimagining of the classic Minesweeper focused on clean UX, strong test coverage, and approachable code for learning React and TypeScript. The game supports multiple difficulty levels, keyboard navigation, a timer, and a flags‑remaining counter.
-
-**Goals:**
-
-- Deliver a polished browser game with responsive layout and dark mode.
-- Showcase maintainable React patterns (components, hooks, state management).
-- Include meaningful tests and developer tooling for easy contribution.
-
+A community-driven, open-source reimagining of the iconic Minesweeper game. Not another generic, copycat clone; We're evolving the game with modern styling and thoughtful UX for a variety of users. 
 ---
 
 ## Quick Start
@@ -73,11 +65,10 @@ The board contains hidden mines. Reveal all non‑mine cells to win.
 
 Default controls:
 
-- Reveal a cell: Left click or press Enter/Space when focused.
-- Flag a cell: Right click or use the keyboard binding shown in the UI.
-- Reset game: Use the on‑screen control or refresh.
+- Reveal a cell: Left click 
+- Flag a cell: Right click 
 
-Difficulty presets adjust board size and mine count. The header shows remaining flags and an active timer.
+Difficulty presets adjust board size and mine count. the remaining flags count is shown above the board
 
 For full rules and tips, see: [[Game Rules]].
 
@@ -93,9 +84,8 @@ For full rules and tips, see: [[Game Rules]].
 
 **Key patterns:**
 
-- Feature‑oriented folders under src/components/feature/* (e.g., GameBoard, GameTimer, GameDifficultySelector).
-- Hooks for UI behavior (e.g., timers, keyboard interactions).
-- Utility modules for pure game logic (board generation, mine placement, updates).
+- Feature‑oriented folders under src/components/feature/* (e.g., GameBoard, DifficultySelect).
+- Utility module for pure game logic (board generation, mine placement, updates).
 
 More details: [[Architecture]].
 
@@ -105,28 +95,30 @@ Representative layout (simplified):
 <details>
 <summary>📁 Click to expand project file structure</summary>
 
-```plaintext
+```
 src/
-  components/
-    feature/
-      GameBoard/
-        Board.tsx
-        Cell/
-          Cell.tsx
-      RemainingFlagsCounter/
-        RemainingFlagsCounter.tsx
-      GameTimer/
-        GameTimer.tsx
-        useGameTimer.ts
-      GameDifficultySelector/
-        GameDifficultySelector.tsx
-  minesweeperUtils/
-    getBoard.ts
-    updateBoard.ts
-    getMineLocations.ts
-  tests/
-    unit/
-      ...
+├── components
+│   └── feature
+│       ├── DifficultySelect
+│       │   ├── DifficultySelect.interfaces.ts
+│       │   ├── DifficultySelect.module.css
+│       │   └── DifficultySelect.tsx
+│       ├── GameBoard
+│       │   ├── Cell
+│       │   │   ├── Cell.interfaces.ts
+│       │   │   ├── Cell.module.css
+│       │   │   └── Cell.tsx
+│       │   ├── GameBoard.interfaces.ts
+│       │   ├── GameBoard.module.css
+│       │   └── GameBoard.tsx
+│       ├── RemainingFlagsCounter
+│       │   ├── RemainingFlagsCounter.interface.ts
+│       │   ├── RemainingFlagsCounter.module.css
+│       │   └── RemainingFlagsCounter.tsx
+│       └── ResultModal
+│           ├── ResultModal.interface.ts
+│           ├── ResultModal.module.css
+│           └── ResultModal.tsx
 ```
 
 </details>
@@ -153,7 +145,6 @@ Follow the PR template and link related issues.
 
 - Unit tests live under src/tests/unit using Vitest and Testing Library.
 - Prefer testing behavior over implementation details.
-- For async/timer behavior, use Vitest fake timers and advance time deterministically.
 
 ### Guides:
 
@@ -161,9 +152,7 @@ Follow the PR template and link related issues.
 
 Accessibility & UX
 
-- Keyboard navigation for board cells and controls.
-- Sufficient color contrast in both light and dark themes.
-- ARIA attributes on interactive elements (e.g., cells and counters).
+- work in progress
 
 See: [[Accessibility Checklist]].
 
@@ -173,11 +162,10 @@ See: [[Accessibility Checklist]].
 
 Planned improvements include:
 
-- Additional difficulty presets and custom board sizes.
-- Polished dark mode and theming options.
-- Sound effects and animations.
-- Expanded keyboard shortcuts and mobile gestures.
-- Performance and bundle size tuning.
+- Home screen with easy access to game rules for new users, and settings/quick play for experienced users
+- Timer and sound effects
+- Custom cell sizes
+- Light/dark mode
 
 The live list is tracked here: [[Roadmap]].
 
@@ -210,13 +198,13 @@ This project adheres to the Contributor Covenant v2.0. Our intent is to ensure a
 ## FAQ
 
 Why another Minesweeper?
-To provide a clean learning reference for React/TypeScript with a real game, strong tests, and modern tooling.
+To evolve the game with modern styling and thoughtful UX, designed to appeal to a variety of users, whilst providing oppurtunities for the community to contribute towards the project. 
 
 Where do I report a bug?
-Open an issue in GitHub with steps to reproduce and environment details. See [[Contributing Guide]].
+Please first check for existing issues. If you don't find anything that matches, open an issue in GitHub with steps to reproduce and environment details. See [[Contributing Guide]].
 
 How do I propose a feature?
-Start a discussion or open a feature request issue. Include the user problem, acceptance criteria, and any mockups.
+Please first check for existing issues. If you don't find anything that matches, open an issue in GitHub with steps to reproduce and environment details. See [[Contributing Guide]].
 
 Links
 
