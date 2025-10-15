@@ -76,40 +76,38 @@ The board contains hidden mines. Reveal all non‑mine cells to win.
 Default controls:
 
 - Reveal a cell: Left click or press Enter/Space when focused.
-Flag a cell: Right click or use the keyboard binding shown in the UI.
-
-Reset game: Use the on‑screen control or refresh.
+- Flag a cell: Right click or use the keyboard binding shown in the UI.
+- Reset game: Use the on‑screen control or refresh.
 
 Difficulty presets adjust board size and mine count. The header shows remaining flags and an active timer.
 
 For full rules and tips, see: [[Game Rules]].
 
-Architecture & Tech Stack
+---
 
-Framework: React
+## Architecture & Tech Stack
 
-Language: TypeScript
+**Framework:** React  
+**Language:** TypeScript  
+**Bundler/Dev Server:** Vite  
+**Tests:** Vitest + @testing-library/react  
+**Linting/Formatting:** ESLint, Prettier  
 
-Bundler/Dev Server: Vite
+**Key patterns:**
 
-Tests: Vitest + @testing-library/react
-
-Linting/Formatting: ESLint, Prettier
-
-Key patterns:
-
-Feature‑oriented folders under src/components/feature/* (e.g., GameBoard, GameTimer, GameDifficultySelector).
-
-Hooks for UI behavior (e.g., timers, keyboard interactions).
-
-Utility modules for pure game logic (board generation, mine placement, updates).
+- Feature‑oriented folders under src/components/feature/* (e.g., GameBoard, GameTimer, GameDifficultySelector).
+- Hooks for UI behavior (e.g., timers, keyboard interactions).
+- Utility modules for pure game logic (board generation, mine placement, updates).
 
 More details: [[Architecture]].
 
 Project Structure
 
 Representative layout (simplified):
+<details>
+<summary>📁 Click to expand project file structure</summary>
 
+```plaintext
 src/
   components/
     feature/
@@ -131,13 +129,17 @@ src/
   tests/
     unit/
       ...
+```
+
+</details>
 
 See: [[File Map]] for an expanded, up‑to‑date tree.
 
-Development Workflow
+--
 
-Create a feature branch from main.
+## Development Workflow
 
+- Create a feature branch from main.
 Commit small, focused changes with clear messages.
 
 Run npm test and ensure all tests pass.
