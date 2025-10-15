@@ -224,6 +224,6 @@ Start a discussion or open a feature request issue. Include the user problem, ac
 
 Links
 
-- Repository: https://github.com/v-gajjar/Minesweeper
-- Issue tracker: link from the repository sidebar
-- Discussions: use the repository Discussions tab for open‑ended questions
+- Repository: [Minesweeper](https://github.com/v-gajjar/Minesweeper)
+- Issue tracker: [Issues](https://github.com/v-gajjar/Minesweeper/issues)
+- Discussions: [Discussions](https://github.com/v-gajjar/Minesweeper/discussions) 
