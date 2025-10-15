@@ -1,3 +1,4 @@
+```plaintext
 .
 ├── .github
 │   ├── ISSUE_TEMPLATE
@@ -68,3 +69,4 @@
 ├── tsconfig.json
 ├── tsconfig.node.json
 └── vite.config.ts
+```
