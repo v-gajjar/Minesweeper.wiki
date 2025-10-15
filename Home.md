@@ -133,7 +133,7 @@ src/
 
 See: [[File Map]] for an expanded, up‑to‑date tree.
 
---
+---
 
 ## Development Workflow
 
