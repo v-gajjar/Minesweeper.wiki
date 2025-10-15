@@ -1,0 +1,8 @@
+- By default, all cells are closed. A number of mines will be randomly distributed across the cells. 
+- The objective of the game is to open all cells that don't contain a mine.
+- If you suspect a cell has a mine, you can "flag" the cell using right click. This will display a flag on the cell. 
+- You can flag as many cells as you want. 
+- You can open a cell using left click, however if you open a mine, the game is over.
+- If you lose the game, incorrectly placed flags will be replaced with a cross, correctly placed flags will remain, and mines hidden in any other cells will be revealed. 
+- The number on a cell is the number of mines hidden within the 8 cells that surround it. 
+- To make the game fairer, mines will not be distributed until the first left-click and won't be placed on the first cell that you open. 
