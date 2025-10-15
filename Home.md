@@ -5,19 +5,19 @@ Welcome to the project wiki. This is the central guide for contributors and curi
 
 Table of Contents
 
-* Project Overview
-* Quick Start
-* How to Play
-* Architecture & Tech Stack
-* Project Structure
-* Development Workflow
-* Testing
-* Accessibility & UX
-* Roadmap
-* Contributing
-* Code of Conduct
-* FAQ
-* Links
+- [Project Overview](#project-overview)
+- [Quick Start](#quick-start)
+- [How to Play](#how-to-play)
+- [Architecture & Tech Stack](#architecture--tech-stack)
+- [Project Structure](#project-structure)
+- [Development Workflow](#development-workflow)
+- [Testing](#testing)
+- [Accessibility & UX](#accessibility--ux)
+- [Roadmap](#roadmap)
+- [Contributing](#contributing)
+- [Code of Conduct](#code-of-conduct)
+- [FAQ](#faq)
+- [Links](#links)
 
 ---
 
