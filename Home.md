@@ -49,7 +49,11 @@ npm install
 npm run dev
 ```
 
-5. Open the app at http://localhost:5173
+5. Open the app at: 
+
+```bash
+http://localhost:5173
+```
 
 6. Run tests
 
