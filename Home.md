@@ -188,7 +188,7 @@ This project adheres to the Contributor Covenant v2.0. Our intent is to ensure a
 - Summary: Be respectful, assume good intent, provide constructive feedback, and protect privacy.
 - Reporting: Email incidents to vgajjarr22@gmail.com. Reports are reviewed promptly and confidentially.
 - Enforcement: Community leaders may remove content, restrict access, or apply bans per severity and history.
-- Full text: [[Code of Conduct]].
+- Full text: [Code of Conduct](https://github.com/v-gajjar/Minesweeper/blob/develop/CODE_OF_CONDUCT.md).
 
 ---
 
