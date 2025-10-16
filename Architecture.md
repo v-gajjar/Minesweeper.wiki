@@ -15,7 +15,7 @@ This diagram illustrates the overall system layout, including the main modules, 
 
 | Layer | Description |
 |-------|--------------|
-| **UI Components** | Presentational React components responsible for rendering the game interface, timer, and counters. |
+| **UI Components**    | Presentational React components responsible for rendering the game interface, timer, and counters. |
 | **Feature Logic** | Encapsulates specific game features such as cell interaction, mine placement, and win/loss conditions. Each feature is isolated under `src/components/feature/`. |
 | **Hooks** | Custom React hooks handle game state, timing, and board logic (e.g., `useGameBoard`, `useGameTimer`). Hooks manage side effects and expose reusable behavior across components. |
 | **Types** | Shared TypeScript types define consistent data contracts (`CellData`, `BoardData`, `Coordinate`, etc.) used across the app. |
