@@ -30,6 +30,9 @@ A community-driven, open-source reimagining of the iconic Minesweeper game. Not 
 
 ```bash
 git clone https://github.com/v-gajjar/Minesweeper.git
+```
+
+```bash
 cd Minesweeper
 ```
 
