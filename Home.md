@@ -49,9 +49,7 @@ npm install
 npm run dev
 ```
 
-5. Open the app at: 
-
-[MindSweeper](http://localhost:5173)
+5. Open the [app](http://localhost:5173)
 
 6. Run tests
 
