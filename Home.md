@@ -156,12 +156,6 @@ Follow the PR template and link related issues.
 
 - [[Testing Guide]] for common patterns and utilities.
 
-Accessibility & UX
-
-- work in progress
-
-See: [[Accessibility Checklist]].
-
 ---
 
 ## Roadmap
