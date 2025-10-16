@@ -195,12 +195,15 @@ This project adheres to the Contributor Covenant v2.0. Our intent is to ensure a
 ## FAQ
 
 Why another Minesweeper?
+
 To evolve the game with modern styling and thoughtful UX, designed to appeal to a variety of users, whilst providing oppurtunities for the community to contribute towards the project. 
 
 Where do I report a bug?
+
 Please first check for existing issues. If you don't find anything that matches, open an issue in GitHub with steps to reproduce and environment details. See [Contributing Guide](https://github.com/v-gajjar/Minesweeper/blob/develop/CONTRIBUTING.md).
 
 How do I propose a feature?
+
 Please first check for existing issues. If you don't find anything that matches, open an issue in GitHub with steps to reproduce and environment details. See [Contributing Guide](https://github.com/v-gajjar/Minesweeper/blob/develop/CONTRIBUTING.md).
 
 Links
