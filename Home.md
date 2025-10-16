@@ -98,7 +98,9 @@ For full rules and tips, see: [[Game Rules]].
 
 More details: [[Architecture]].
 
-Project Structure
+---
+
+##Project Structure
 
 Representative layout (simplified):
 <details>
