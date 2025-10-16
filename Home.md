@@ -32,25 +32,26 @@ A community-driven, open-source reimagining of the iconic Minesweeper game. Not 
 git clone https://github.com/v-gajjar/Minesweeper.git
 ```
 
+2. Cd into the directory
 ```bash
 cd Minesweeper
 ```
 
-2. Install dependencies
+3. Install dependencies
 
 ```bash
 npm install
 ```
 
-3. Start the dev server
+4. Start the dev server
 
 ```bash 
 npm run dev
 ```
 
-4. Open the app at http://localhost:5173
+5. Open the app at http://localhost:5173
 
-5. Run tests
+6. Run tests
 
 ```bash
 npm test
