@@ -197,7 +197,7 @@ This project adheres to the Contributor Covenant v2.0. Our intent is to ensure a
 
 ## Why another Minesweeper?
 
-To evolve the classic game with modern styling and thoughtful UX — designed to appeal to a wide range of users while providing opportunities for the community to contribute.
+To evolve the classic game with modern styling and thoughtful UX designed to appeal to a wide range of users while providing opportunities for the community to contribute.
 
 ---
 
