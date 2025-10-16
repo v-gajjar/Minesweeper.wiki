@@ -9,7 +9,6 @@ Table of Contents
 - [Project Structure](#project-structure)
 - [Development Workflow](#development-workflow)
 - [Testing](#testing)
-- [Accessibility & UX](#accessibility--ux)
 - [Roadmap](#roadmap)
 - [Contributing](#contributing)
 - [Code of Conduct](#code-of-conduct)
