@@ -100,7 +100,7 @@ More details: [[Architecture]].
 
 ---
 
-##Project Structure
+## Project Structure
 
 Representative layout (simplified):
 <details>
