@@ -52,7 +52,7 @@ npm run dev
 5. Open the app at: 
 
 ```bash
-http://localhost:5173
+[MindSweeper] (http://localhost:5173)
 ```
 
 6. Run tests
