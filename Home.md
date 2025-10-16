@@ -194,17 +194,36 @@ This project adheres to the Contributor Covenant v2.0. Our intent is to ensure a
 
 ## FAQ
 
-Why another Minesweeper?
 
-To evolve the game with modern styling and thoughtful UX, designed to appeal to a variety of users, whilst providing oppurtunities for the community to contribute towards the project. 
+## Why another Minesweeper?
 
-Where do I report a bug?
+To evolve the classic game with modern styling and thoughtful UX — designed to appeal to a wide range of users while providing opportunities for the community to contribute.
 
-Please first check for existing issues. If you don't find anything that matches, open an issue in GitHub with steps to reproduce and environment details. See [Contributing Guide](https://github.com/v-gajjar/Minesweeper/blob/develop/CONTRIBUTING.md).
+---
 
-How do I propose a feature?
+## Where do I report a bug?
 
-Please first check for existing issues. If you don't find anything that matches, open an issue in GitHub with steps to reproduce and environment details. See [Contributing Guide](https://github.com/v-gajjar/Minesweeper/blob/develop/CONTRIBUTING.md).
+Before creating a new issue, please check the existing [Issues](https://github.com/v-gajjar/Minesweeper/issues) to avoid duplicates.  
+If you don’t find anything that matches, open a new issue including:
+
+- Clear steps to reproduce  
+- Your environment details (browser, OS, etc.)
+
+For more details, see the [Contributing Guide](https://github.com/v-gajjar/Minesweeper/blob/develop/CONTRIBUTING.md).
+
+---
+
+## How do I propose a feature?
+
+Check for existing requests first in [Issues](https://github.com/v-gajjar/Minesweeper/issues).  
+If your idea hasn’t been logged, open a new issue describing:
+
+- The problem or enhancement opportunity  
+- The proposed solution or desired behavior  
+- Any supporting examples or references  
+
+See the [Contributing Guide](https://github.com/v-gajjar/Minesweeper/blob/develop/CONTRIBUTING.md) for submission details.
+
 
 Links
 
