@@ -14,6 +14,7 @@ Table of Contents
 - [Code of Conduct](#code-of-conduct)
 - [FAQ](#faq)
 - [Links](#links)
+- [Scripts](#scripts)
 
 ---
 
