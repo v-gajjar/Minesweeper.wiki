@@ -89,7 +89,7 @@ For full rules and tips, see: [[Game Rules]].
 The Minesweeper app follows a modular React architecture with clear separation between game logic, UI components, and configuration.  
 You can explore a detailed breakdown of the structure, data flow, and component interactions in the wiki:
 
-View Architecture Details in the Wiki: [[[FileArchitectureMap]]
+View Architecture Details in the Wiki: [[ArchitectureMap]]
 
 ---
 
