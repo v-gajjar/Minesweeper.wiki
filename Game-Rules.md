@@ -1,10 +1,35 @@
-- The game begins with all cells hidden. A set number of mines are randomly distributed across the board once the first move is made.  
-- Your goal is to **reveal every safe cell**—that is, every cell that does not contain a mine.  
-- If you **left-click** on a cell containing a mine, the game ends immediately.  
-- If you **right-click** on a cell, it places a **flag** to mark a suspected mine. You may flag or unflag any number of cells as you play.  
-- When the game ends:
-  - **Correctly placed flags** remain visible.  
-  - **Incorrectly placed flags** are marked with a cross.  
-  - All remaining hidden mines are revealed.  
-- Each revealed numbered cell indicates **how many mines** are located in the eight surrounding cells. Use this information to infer safe moves.  
-- To ensure fairness, **mines are not generated until your first left-click**, and the first opened cell is guaranteed to be safe.  
+### 🕹️ How to Play
+
+Minesweeper begins with all cells hidden. Once you make your **first move**, a set number of mines are randomly placed on the board — but never on that first cell.
+
+Your objective is simple: **reveal every safe cell** without triggering a mine 💣
+
+---
+
+#### Game Basics
+- **Left-click** a cell to reveal it.  
+  - If it’s a mine → game over!  
+- **Right-click** a cell to place or remove a **flag** 🚩 marking a suspected mine.  
+- Each revealed number shows **how many mines** are hidden in the 8 surrounding cells. Use logic to uncover safe spots.
+
+---
+
+#### When the Game Ends
+- **Correct flags** remain visible.  
+- **Incorrect flags** are marked with a cross.  
+- All remaining hidden mines are revealed.
+
+---
+
+#### Fair Start
+Mines are **not placed** until your first click, ensuring your opening move is always safe.
+
+---
+
+#### Difficulty Levels
+
+| Level        | Board Size | Mines |
+|---------------|-------------|-------|
+| **Beginner**      | 9 × 9  | 10 |
+| **Intermediate**  | 16 × 16 | 40 |
+| **Expert**        | 16 × 30 | 80 |
