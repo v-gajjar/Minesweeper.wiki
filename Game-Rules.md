@@ -28,8 +28,8 @@ Mines are **not placed** until your first click, ensuring your opening move is a
 
 #### Difficulty Levels
 
-| Level        | Board Size | Mines |
-|---------------|-------------|-------|
-| **Beginner**      | 9 × 9  | 10 |
-| **Intermediate**  | 16 × 16 | 40 |
-| **Expert**        | 16 × 30 | 80 |
+| Level        | Board Size           | Mines |
+|--------------|----------------------|-------|
+| Beginner     | 9 × 9                | 10    |
+| Intermediate | 16 × 16              | 40    |
+| Expert       | 16 × 30              | 80    |
