@@ -159,6 +159,27 @@ Follow the PR template and link related issues.
 
 ---
 
+## Scripts
+
+Run with `npm run <script>` (see package.json for full list).
+
+| Category       | Script        | Description                               |
+|----------------|---------------|-------------------------------------------|
+| **Dev**        | dev           | Start dev server                          |
+|                | build         | Type-check + production build             |
+|                | preview       | Preview production build                  |
+| **Test**       | test          | Run all tests once                        |
+|                | test:watch    | Run tests in watch mode                   |
+| **Deploy**     | predeploy     | Build before deploy                       |
+|                | deploy        | Publish to GitHub Pages                   |
+| **Lint/Format**| lint / lint:fix       | ESLint (JS/TS)                  |
+|                | lint:css / lint:css:fix | Stylelint (CSS/SCSS)          |
+|                | format / format:check | Prettier                           |
+| **Checks**     | check         | Run Prettier + ESLint                     |
+|                | check:fix     | Run Prettier + ESLint (auto-fix)          |
+
+---
+
 ## Roadmap
 
 Planned improvements include:
