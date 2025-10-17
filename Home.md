@@ -9,12 +9,12 @@ Table of Contents
 - [Project Structure](#project-structure)
 - [Development Workflow](#development-workflow)
 - [Testing](#testing)
+- [Scripts](#scripts)
 - [Roadmap](#roadmap)
 - [Contributing](#contributing)
 - [Code of Conduct](#code-of-conduct)
 - [FAQ](#faq)
 - [Links](#links)
-- [Scripts](#scripts)
 
 ---
 
