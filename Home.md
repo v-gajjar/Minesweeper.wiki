@@ -84,20 +84,12 @@ For full rules and tips, see: [[Game Rules]].
 
 ---
 
-## Architecture & Tech Stack
+## Architecture
 
-**Framework:** React  
-**Language:** TypeScript  
-**Bundler/Dev Server:** Vite  
-**Tests:** Vitest + @testing-library/react  
-**Linting/Formatting:** ESLint, Prettier  
+The Minesweeper app follows a modular React architecture with clear separation between game logic, UI components, and configuration.  
+You can explore a detailed breakdown of the structure, data flow, and component interactions in the wiki:
 
-**Key patterns:**
-
-- Feature‑oriented folders under src/components/feature/* (e.g., GameBoard, DifficultySelect).
-- Utility module for pure game logic (board generation, mine placement, updates).
-
-More details: [[Architecture]].
+View Architecture Details in the Wiki: [[[FileArchitectureMap]]
 
 ---
 
