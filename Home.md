@@ -5,7 +5,7 @@ Table of Contents
 - [Project Overview](#project-overview)
 - [Quick Start](#quick-start)
 - [How to Play](#how-to-play)
-- [Architecture & Tech Stack](#architecture--tech-stack)
+- [Architecture](#architecture)
 - [Project Structure](#project-structure)
 - [Development Workflow](#development-workflow)
 - [Testing](#testing)
