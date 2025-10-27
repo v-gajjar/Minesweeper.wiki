@@ -106,6 +106,13 @@ See: [[Architecture]] for a detailed breakdown of structure and data flow.
 
 ## Tech Stack
 
+| Name                                                                  | Version | Description                                                 |
+| :-------------------------------------------------------------------- | :------ | :---------------------------------------------------------- |
+| [React](https://react.dev/)                                           | ^18.3.1 | UI library for building components.                         |
+| [Vite](https://vitejs.dev/)                                           | ^6.0.5  | Fast dev server & bundler.                                  |
+| [classnames](https://www.npmjs.com/package/classnames)                | ^2.5.1  | Utility for conditional classNames.                         |
+| [Phosphor Icons](https://www.npmjs.com/package/@phosphor-icons/react) | ^2.1.7  | Flexible icon set for React.                                |
+
 ---
 
 ## Project Structure
