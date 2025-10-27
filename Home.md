@@ -61,7 +61,7 @@ http://localhost:5173
 npm test
 ```
 
-6. Verify a production build
+### Verify a production build
 
 Run a production-optimized build locally to verify everything works before deployment.
 
