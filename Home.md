@@ -63,8 +63,18 @@ npm test
 
 6. Verify a production build
 
+Run a production-optimized build locally to verify everything works before deployment.
+
+1. Build the app
+
 ```bash
 npm run build
+```
+
+2. Preview the production build locally
+
+```bash
+npm run preview
 ```
 
 ---
