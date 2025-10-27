@@ -6,6 +6,7 @@ Table of Contents
 - [Quick Start](#quick-start)
 - [How to Play](#how-to-play)
 - [Architecture](#architecture)
+- [Tech Stack](#tech-stack)
 - [Project Structure](#project-structure)
 - [Development Workflow](#development-workflow)
 - [Testing](#testing)
@@ -100,6 +101,10 @@ The Minesweeper app follows a modular React architecture with clear separation b
 You can explore a detailed breakdown of the structure, data flow, and component interactions in the wiki:
 
 See: [[Architecture]] for a detailed breakdown of structure and data flow.
+
+---
+
+## Tech Stack
 
 ---
 
