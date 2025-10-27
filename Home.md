@@ -174,12 +174,39 @@ Run with `npm run <script>` (see package.json for full list).
 
 ## Roadmap
 
-Planned improvements include:
+### Current priorities (to be updated once these have been met)
 
-- Home screen with easy access to game rules for new users, and settings/quick play for experienced users
-- Timer and sound effects
-- Custom cell sizes
-- Light/dark mode
+1. Refactoring the existing codebase; improve separation of concerns, reduce over-engineering, better meet React best practises and create a scalable, maintainable and well organised architecture
+   - breaking up App.tsx
+   - improvements to components
+   - replace normalise CSS so rules use consistent capitalisation
+
+2. Write (or re-write) unit tests using Vitest and React-Testing-Library
+3. Write end to end (e2e) tests using Playwrite
+4. If tests reveal enough clues regarding the longpress bug then fix this
+5. If tests do not help to reveal clues regarding the longpress bug then use BrowserStack to find the issue
+6. If necessary (to help fix the longpress bug) then refactor the state management to introduce centralised state management (using Context, useReducer or Zustand)
+7. Add Storybook for documenting existing components
+8. Fix up the keyboard navigation for the Board (not working for flagging)
+9. Add Radix Primitives Dialog into the ResultModal implementation (for improved accessibility and keyboard navigation support
+10. Create a GameScreen to replace the current screen
+11. Add a HomeScreen:
+    - Add a Rules Modal
+    - Add a "Play now" which goes to GameScreen
+    - Add a Settings Modal
+    - Move the DifficultySelect from GameScreen and into SettingsModal
+    - Into Radix Primitives Select into the DifficultySelect to replace the html5 select
+
+12. refactor the layout on GameScreen
+    - Create a mini dashboard above the Board
+    - Remaining Flags Counter positioned to left of dashboard
+    - Add a Timer, positioned to right of dashboard
+    - Add a restart icon, positioned in middle of dashboard
+
+At this point it should be then decided what features should be next prioritised
+
+
+
 
 The live list is tracked here: [[Roadmap]].
 
