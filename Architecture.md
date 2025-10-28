@@ -7,7 +7,7 @@ This page provides an overview of the core structure, component relationships, a
 
 ![Architecture Diagram](path/to/image.png)
 
-This diagram illustrates the overall system layout, including the main modules, feature boundaries, and communication patterns.
+This diagram illustrates the UI that we are working towards building. Currently there is just one "screen" - represented by the App.tsx component.
 
 ---
 
@@ -15,9 +15,7 @@ This diagram illustrates the overall system layout, including the main modules, 
 
 | Layer | Description |
 |-------|--------------|
-| **UI Components** | Presentational React components responsible for rendering the game interface, timer, and counters. |
-| **Feature Logic** | Encapsulates specific game features such as cell interaction, mine placement, and win/loss conditions. Each feature is isolated under `src/components/feature/`. |
-| **Hooks** | Custom React hooks handle game state, timing, and board logic (e.g., `useGameBoard`, `useGameTimer`). Hooks manage side effects and expose reusable behavior across components. |
+| **Feature** | Encapsulates specific game features such as cell interaction, mine placement, and win/loss conditions. Each feature is isolated under `src/components/feature/`. |
 | **Types** | Shared TypeScript types define consistent data contracts (`CellData`, `BoardData`, `Coordinate`, etc.) used across the app. |
 | **Utils** | Pure utility functions supporting operations like random mine generation, adjacency checks, and coordinate mapping. These are testable and side-effect-free. |
 | **Tests** | Unit and integration tests written with Vitest ensure stable gameplay logic and prevent regressions across key modules. |
@@ -27,10 +25,10 @@ This diagram illustrates the overall system layout, including the main modules, 
 ## Component Relationships
 
 - `App.tsx` acts as the root entry point, connecting all features (flag counter, timer, and game board).  
-- `GameBoard` handles the layout of cells and receives input from the player.  
+- `Board` handles the layout of cells and receives input from the player. 
+- `DifficultySelet` determines which the size of the board and number of mines that are hidden. 
 - `Cell` manages individual cell state and delegates click or flag actions upward.  
-- `RemainingFlagsCounter` and `GameTimer` track progress and game status independently but share state through centralized hooks.  
-- `Win` and `Loss` components display end-game conditions and reset options.  
+- `RemainingFlagsCounter` tells the user how many flags are remaining, and is based on the mine count.  
 
 ---
 
@@ -43,7 +41,7 @@ This diagram illustrates the overall system layout, including the main modules, 
    Left-clicks open cells, right-clicks toggle flags. Events propagate through the board to update the relevant cell and surrounding logic.  
 
 3. **State Management**  
-   The board state (open/closed/flagged/mine) is maintained locally within the `useGameBoard` hook and propagated to child components.  
+   The board state (open/closed/flagged/mine) is currently all within App.tsx and passed down to child components as relevant.  
 
 4. **Win/Loss Evaluation**  
    After each action, the board is evaluated to check for victory (all non-mine cells revealed) or loss (mine clicked).  
