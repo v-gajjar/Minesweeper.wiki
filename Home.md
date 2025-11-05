@@ -123,6 +123,11 @@ Representative layout (simplified):
 
 ```
 src/
+├── App.css
+├── App.tsx
+├── assets
+│   ├── Minesweeper-16-06-2025.gif
+│   └── ui-flow.png
 ├── components
 │   └── feature
 │       ├── DifficultySelect
