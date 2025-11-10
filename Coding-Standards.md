@@ -94,7 +94,7 @@ feat: add timer component to dashboard
 Example:
 
 ```bash
-feature/timer-component
+git checkout -b feature/timer-component
 ```
 
 ---
