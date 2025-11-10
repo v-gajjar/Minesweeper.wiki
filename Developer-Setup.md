@@ -1,10 +1,10 @@
-# 🛠️ Developer Setup
+# Developer Setup
 
 Get your environment ready to run and contribute to the project.
 
 ---
 
-## 🔧 Prerequisites
+## Prerequisites
 
 Before setting up the project locally, ensure you have the following tools installed:
 
@@ -22,7 +22,7 @@ Before setting up the project locally, ensure you have the following tools insta
 
 ---
 
-## 📦 Installing Dependencies
+## Installing Dependencies
 
 Clone the repository and install dependencies:
 
@@ -45,7 +45,7 @@ npm i
 
 ---
 
-▶️ Running the App Locally
+Running the App Locally
 
 Start the development server:
 
@@ -57,7 +57,7 @@ Then open your browser to (http://localhost:5173)[http://localhost:5173] (Vite d
 
 ---
 
-🧰 Recommended Setup
+Recommended Setup
 
 - Use Node.js LTS for consistency.
 - Enable format on save in VS Code.
@@ -70,7 +70,7 @@ npm run lint
 
 ---
 
-🧪 Optional Tools
+Optional Tools
 
 For contributors who want to explore more:
 
@@ -80,5 +80,5 @@ For contributors who want to explore more:
 npm run test
 ```
 
-✅ Once your environment is set up, head over to the [Quick Start](./Quick-Start.md)￼ guide to launch and explore the project.
+Once your environment is set up, head over to the [Quick Start](./Quick-Start.md)￼ guide to launch and explore the project.
 
