@@ -51,7 +51,7 @@ npm run lint:css
 npm run format:check
 ```
 
-5. Component Guidelines
+## 5. Component Guidelines
 
 - Keep components small and focused on a single responsibility.
 - Extract logic into custom hooks when reusable or complex.
@@ -61,7 +61,7 @@ npm run format:check
 
 ---
 
-6. TypeScript Practices
+## 6. TypeScript Practices
 
 - Always type function parameters and return values.
 - Prefer interfaces for public shapes and types for unions or utility definitions.
@@ -70,7 +70,7 @@ npm run format:check
 
 ---
 
-7. Commits and Branches
+##7. Commits and Branches
 
 - Follow Conventional Commits:
 	- feat: new feature
@@ -87,9 +87,9 @@ feat: add timer component to dashboard
 ```
 
 - Branch naming:
-- feature/<short-description>
-- fix/<short-description>
-- docs/<short-description>
+	- feature/<short-description>
+	- fix/<short-description>
+	- docs/<short-description>
 
 Example:
 
@@ -99,7 +99,7 @@ feature/timer-component
 
 ---
 
-8. Testing
+## 8. Testing
 
 - Use Vitest with React Testing Library.
 - Write tests for all logic-heavy components and hooks.
@@ -112,7 +112,7 @@ npm test
 
 ---
 
-9. Documentation and Comments
+## 9. Documentation and Comments
 
 - Keep code self-explanatory; comment only when necessary.
 - Use JSDoc-style comments for complex functions or interfaces.
@@ -120,7 +120,7 @@ npm test
 
 ---
 
-10. Pull Requests
+## 10. Pull Requests
 
 - Ensure all lint, test, and format checks pass.
 - Include screenshots for UI changes.
