@@ -3,6 +3,7 @@ Welcome to the project wiki. This is the central guide for contributors and curi
 Table of Contents
 
 - [Project Overview](#project-overview)
+- [Developer Setup](#Developer-Setup)
 - [Quick Start](#quick-start)
 - [How to Play](#how-to-play)
 - [Architecture](#architecture)
