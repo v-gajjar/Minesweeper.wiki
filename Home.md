@@ -3,13 +3,14 @@ Welcome to the project wiki. This is the central guide for contributors and curi
 Table of Contents
 
 - [Project Overview](#project-overview)
-- [Developer Setup](#Developer-Setup)
+- [Developer Setup](#developer-setup)
 - [Quick Start](#quick-start)
 - [How to Play](#how-to-play)
 - [Architecture](#architecture)
 - [Tech Stack](#tech-stack)
 - [Project Structure](#project-structure)
 - [Development Workflow](#development-workflow)
+- [Coding Standards](#coding-standards)
 - [Testing](#testing)
 - [Scripts](#scripts)
 - [Roadmap](#roadmap)
