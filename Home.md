@@ -26,6 +26,11 @@ A community-driven, open-source reimagining of the iconic Minesweeper game. Not 
 
 ---
 
+## Developer Setup
+
+Sdfsdf
+
+---
 ## Quick Start
 
 1. Clone the repository
