@@ -126,7 +126,3 @@ npm test
 - Include screenshots for UI changes.
 - Reference related issues in the PR description.
 - Keep changes small and focused.
-
-```bash
-Would you like me to make this downloadable as a `.md` file next?
-```
