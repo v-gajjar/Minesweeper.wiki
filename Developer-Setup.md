@@ -1,6 +1,6 @@
 # 🛠️ Developer Setup
 
-> Get your environment ready to run and contribute to the project.
+Get your environment ready to run and contribute to the project.
 
 ---
 
