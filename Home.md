@@ -28,7 +28,8 @@ A community-driven, open-source reimagining of the iconic Minesweeper game. Not 
 
 ## Developer Setup
 
-Sdfsdf
+Before running the app, make sure your local environment is ready.  
+See [Developer Setup](./Developer-Setup.md) for installation steps, IDE tips, and required tools.
 
 ---
 ## Quick Start
