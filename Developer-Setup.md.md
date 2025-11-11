@@ -29,12 +29,12 @@ Clone the repository and install dependencies:
 1. Clone the repo:
 
 ```bash
-git clone https://github.com/<your-org>/<your-repo>.git
+git clone git clone https://github.com/v-gajjar/Minesweeper.git
 ```
 2. Cd into the project folder:
 
 ```bash
-cd <your-repo>
+cd Minesweeper
 ```
 
 3. Install the node packages
