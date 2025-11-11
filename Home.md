@@ -46,7 +46,6 @@ See [Developer Setup](./Developer-Setup.md) for installation steps, IDE tips, an
 
    ```bash
    git clone https://github.com/v-gajjar/Minesweeper.git
-   cd Minesweeper
    ```
 2. Cd into the Mindswepper
 
