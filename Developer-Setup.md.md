@@ -40,8 +40,9 @@ Clone the repository and install dependencies:
 1. Clone the repo:
 
 ```bash
-git clone git clone https://github.com/v-gajjar/Minesweeper.git
+git clone https://github.com/v-gajjar/Minesweeper.git
 ```
+
 2. Cd into the project folder:
 
 ```bash
@@ -75,6 +76,8 @@ Then open your browser to [http://localhost:5173](http://localhost:5173) (Vite d
 - Keep Prettier and Stylelint configs aligned with the repo’s .prettierrc and .stylelintrc.json.
 - Run lint checks locally before pushing:
 
+1.  Run the linter:
+
 ```bash
 npm run lint
 ```
@@ -87,6 +90,7 @@ For contributors who want to explore more:
 
 - Vitest — run component and logic tests
 
+1.  How to run the vitests:
 ```bash
 npm run test
 ```
@@ -100,11 +104,15 @@ Once your environment is set up, head over to the [Quick Start](https://github.c
 
 ### Create a New Branch
 
+1.  How to create a new local branch:
+
 ```bash
 git checkout -b feature/my-new-feature
 ```
 
 ### Switch Branches
+
+1.  How to switch branches:
 
 ```bash
 git checkout develop
@@ -112,12 +120,10 @@ git checkout develop
 
 ### Pull the Latest Changes
 
-```bash
-git fetch origin
-```
+1.  How to pull latest changes from origin:
 
 ```bash
-pull origin develop
+git fetch origin
 ```
 
 ### Stage and Commit Changes
@@ -135,6 +141,7 @@ git add .
 ```
 
 3.  Commit your changes with a descriptive message:
+
 ```bash 
 git commit -m "Add new feature for flag counter"
 ```
@@ -142,6 +149,7 @@ git commit -m "Add new feature for flag counter"
 ### Push Your Branch
 
 1. Push your local changes to the remote:
+
 ```bash
 git push origin feature/my-new-feature
 ```
@@ -149,6 +157,7 @@ git push origin feature/my-new-feature
 ### Sync with Remote Changes
 
 1.  Commit your changes with a descriptive message:
+
 ```bash
 git pull --rebase origin develop
 ```
