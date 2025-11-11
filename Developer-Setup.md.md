@@ -56,7 +56,7 @@ npm i
 
 ---
 
-Running the App Locally
+## Running the App Locally
 
 Start the development server:
 
@@ -68,7 +68,7 @@ Then open your browser to [http://localhost:5173](http://localhost:5173) (Vite d
 
 ---
 
-Recommended Setup
+## Recommended Setup
 
 - Use Node.js LTS for consistency.
 - Enable format on save in VS Code.
@@ -81,7 +81,7 @@ npm run lint
 
 ---
 
-Optional Tools
+## Optional Tools
 
 For contributors who want to explore more:
 
@@ -135,7 +135,6 @@ git add .
 ```
 
 3.  Commit your changes with a descriptive message:
-
 ```bash 
 git commit -m "Add new feature for flag counter"
 ```
@@ -143,7 +142,6 @@ git commit -m "Add new feature for flag counter"
 ### Push Your Branch
 
 1. Push your local changes to the remote:
-
 ```bash
 git push origin feature/my-new-feature
 ```
@@ -151,7 +149,6 @@ git push origin feature/my-new-feature
 ### Sync with Remote Changes
 
 1.  Commit your changes with a descriptive message:
-
 ```bash
 git pull --rebase origin develop
 ```
