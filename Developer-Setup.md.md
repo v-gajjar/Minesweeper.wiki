@@ -80,5 +80,5 @@ For contributors who want to explore more:
 npm run test
 ```
 
-Once your environment is set up, head over to the [Quick Start](./Quick-Start.md)￼ guide to launch and explore the project.
+Once your environment is set up, head over to the [Quick Start](https://github.com/v-gajjar/Minesweeper/wiki#quick-start)￼ guide to launch and explore the project.
 
