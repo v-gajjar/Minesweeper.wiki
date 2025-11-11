@@ -48,29 +48,28 @@ See [Developer Setup](./Developer-Setup.md) for installation steps, IDE tips, an
    git clone https://github.com/v-gajjar/Minesweeper.git
    cd Minesweeper
    ```
+2. Cd into the Mindswepper
 
-2. Install dependencies:
+   ```bash
+   cd Minesweeper
+   ```
+
+3. Install dependencies:
 
    ```bash
    npm ci
    ```
 
-3. Start the development server:
+4. Start the development server:
 
    ```bash
    npm run dev
    ```
 
-4. Open the app in your browser:
+5. Open the app in your browser:
 
    ```bash
    http://localhost:5173
-   ```
-
-5. Run tests:
-
-   ```bash
-   npm test
    ```
 
 ### Verify a production build
