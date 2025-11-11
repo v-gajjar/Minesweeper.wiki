@@ -4,6 +4,17 @@ Get your environment ready to run and contribute to the project.
 
 ---
 
+## Table of Contents
+
+- [Prerequisites](#prerequisites)
+- [Installing Dependencies](#installing-dependencies)
+- [Running the App Locally](#running-the-app-locally)
+- [Recommended Setup](#recommended-setup)
+- [Optional Tools](#optional-tools)
+- [Git Basics for Contributors](#git-basics-for-contributors)
+
+---
+
 ## Prerequisites
 
 Before setting up the project locally, ensure you have the following tools installed:
@@ -82,3 +93,65 @@ npm run test
 
 Once your environment is set up, head over to the [Quick Start](https://github.com/v-gajjar/Minesweeper/wiki#quick-start)￼ guide to launch and explore the project.
 
+---
+
+
+## Git Basics for Contributors
+
+### Create a New Branch
+
+```bash
+git checkout -b feature/my-new-feature
+```
+
+### Switch Branches
+
+```bash
+git checkout develop
+```
+
+### Pull the Latest Changes
+
+```bash
+git fetch origin
+```
+
+```bash
+pull origin develop
+```
+
+### Stage and Commit Changes
+
+1.  Check the current status of your branch:
+
+```bash 
+git status 
+```
+
+2.  Add your modified files to the staging area:
+
+```bash 
+git add .
+```
+
+3.  Commit your changes with a descriptive message:
+
+```bash 
+git commit -m "Add new feature for flag counter"
+```
+
+### Push Your Branch
+
+1. Push your local changes to the remote:
+
+```bash
+git push origin feature/my-new-feature
+```
+
+### Sync with Remote Changes
+
+1.  Commit your changes with a descriptive message:
+
+```bash
+git pull --rebase origin develop
+```
