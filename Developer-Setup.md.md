@@ -156,7 +156,7 @@ git push origin feature/my-new-feature
 
 ### Sync with Remote Changes
 
-1.  Commit your changes with a descriptive message:
+1.  Rebase your local branch with the latest changes:
 
 ```bash
 git pull --rebase origin develop
