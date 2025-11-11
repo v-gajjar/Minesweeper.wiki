@@ -53,7 +53,7 @@ Start the development server:
 npm run dev
 ```
 
-Then open your browser to (http://localhost:5173)[http://localhost:5173] (Vite default).
+Then open your browser to [http://localhost:5173](http://localhost:5173) (Vite default).
 
 ---
 
