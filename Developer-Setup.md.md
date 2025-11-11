@@ -88,7 +88,7 @@ npm run lint
 
 For contributors who want to explore more:
 
-- Vitest — run component and logic tests
+- **Vitest** — run component and logic tests
 
 1.  How to run the Vitest:
 ```bash
