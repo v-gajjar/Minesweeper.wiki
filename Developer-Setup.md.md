@@ -19,6 +19,10 @@ Get your environment ready to run and contribute to the project.
 
 Before setting up the project locally, ensure you have the following tools installed:
 
+- pnpm — [Install globally](https://pnpm.io/installation)￼
+Recommended package manager for this project.
+Provides faster installs, better caching, and more reliable dependency handling.
+
 - **Node.js (v18 or higher)** — [Download from nodejs.org](https://nodejs.org/en/download)  
   Includes **npm**, which is used to install project dependencies.
 
