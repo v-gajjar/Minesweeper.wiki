@@ -56,13 +56,13 @@ See [Developer Setup](./Developer-Setup.md) for installation steps, IDE tips, an
 3. Install dependencies:
 
    ```bash
-   npm ci
+   pnpm ci
    ```
 
 4. Start the development server:
 
    ```bash
-   npm run dev
+   pnpm run dev
    ```
 
 5. Open the app in your browser:
@@ -76,8 +76,8 @@ See [Developer Setup](./Developer-Setup.md) for installation steps, IDE tips, an
 Run a production-optimized build locally before deployment:
 
 ```bash
-npm run build
-npm run preview
+pnpm run build
+pnpm run preview
 ```
 
 ---
